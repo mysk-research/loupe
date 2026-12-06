@@ -67,10 +67,41 @@ enum MockData {
     /// Apps the persona "has installed". Drives both the Installed Apps
     /// category and the behavioral inference cards so they stay consistent.
     static let detectedApps: Set<String> = [
-        "WhatsApp", "Telegram", "Signal", "Instagram", "X", "Threads",
-        "Reddit", "Discord", "Slack", "GitHub", "1Password", "ProtonMail",
-        "ProtonVPN", "Spotify", "YouTube", "Uber", "Duolingo", "Tesla",
+        // Messaging
+        "WhatsApp", "Telegram", "Signal", "Messenger", "Viber", "Line",
+        "WeChat", "Skype", "Threema", "Wire",
+
+        // Social
+        "Instagram", "X", "Threads", "Facebook", "TikTok", "Snapchat",
+        "Reddit", "Discord", "Pinterest", "LinkedIn", "Tumblr", "Mastodon",
+        "Bluesky", "BeReal",
+
+        // Work & Development
+        "Slack", "GitHub", "Microsoft Teams", "Zoom", "Notion", "Trello",
+        "Asana", "Outlook", "Gmail", "Google Drive", "Dropbox", "OneDrive",
+
+        // Security & Privacy
+        "1Password", "Bitwarden", "LastPass", "Dashlane", "ProtonMail",
+        "ProtonVPN", "NordVPN", "ExpressVPN", "Authy", "Google Authenticator",
+        "DuckDuckGo", "Brave", "Firefox", "Chrome",
+
+        // Music & Video
+        "Spotify", "YouTube", "Netflix", "Disney+", "Prime Video", "Twitch",
+        "SoundCloud", "Deezer", "Shazam",
+
+        // Transport & Travel
+        "Uber", "Lyft", "Bolt", "Airbnb", "Booking", "Google Maps", "Waze",
+
+        // Finance
+        "PayPal", "Revolut", "Venmo", "Cash App", "Coinbase", "Binance",
+
+        // Shopping & Food
+        "Amazon", "eBay", "Vinted", "Deliveroo", "Glovo", "Just Eat",
+
+        // Other
+        "Duolingo", "Tesla", "Tinder", "Bumble", "Strava",
     ]
+
 
     // MARK: - Narrative (highlights + onboarding page 3)
 
